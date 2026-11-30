@@ -3093,3 +3093,72 @@ main {
     font-size: 13px;
   }
 }
+
+/* ===== トップページ：季節のお知らせ ===== */
+.home-page .seasonal-notice {
+  padding: 28px 0;
+  background: var(--accent);
+  color: var(--text);
+}
+
+.home-page .seasonal-notice-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+}
+
+.home-page .seasonal-notice-content {
+  min-width: 0;
+}
+
+.home-page .seasonal-notice-label {
+  margin: 0 0 6px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.home-page .seasonal-notice h2 {
+  margin: 0 0 10px;
+  font-family: inherit;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.home-page .seasonal-notice-description {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+  letter-spacing: 0.04em;
+}
+
+.home-page .seasonal-notice-button {
+  min-width: 0;
+  padding: 12px 20px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .home-page .seasonal-notice {
+    padding: 20px 0;
+  }
+
+  .home-page .seasonal-notice-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .home-page .seasonal-notice h2 {
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+  }
+
+  .home-page .seasonal-notice-button {
+    width: 100%;
+  }
+}
