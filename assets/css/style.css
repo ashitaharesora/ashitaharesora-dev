@@ -729,7 +729,7 @@ main {
 
 .home-page .hero-slideshow .hero-slide--second {
   --hero-slide-position: center 58%;
-  background-image: url('../img/Nagamachi.png');
+  background-image: url('../img/Nagamachi.png?v=34d272af');
   opacity: 0;
   transition: opacity 2s ease-in-out;
   will-change: opacity;
