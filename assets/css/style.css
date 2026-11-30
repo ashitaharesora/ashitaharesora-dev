@@ -3183,15 +3183,20 @@ main {
 }
 
 /* ===== 共通ヘッダー：事務所名の区切り線 ===== */
+.site-header .brand-name {
+  column-gap: 0;
+}
+
 .site-header .brand-name-labor {
   position: relative;
-  padding-left: 0.4em;
+  padding-left: 0.6em;
 }
 
 .site-header .brand-name-labor::before {
   content: "";
   position: absolute;
-  left: 0;
+  left: 0.3em;
+  transform: translateX(-50%);
   top: 0.15em;
   bottom: 0.15em;
   border-left: 1px solid rgba(0, 81, 131, .4);
@@ -3202,38 +3207,17 @@ main {
   margin-top: 28px;
 }
 
-.home-profile-section .staff-photo-placeholder {
-  display: grid;
-  place-items: center;
-  background: var(--accent);
-  color: var(--muted);
-  text-align: center;
-  font-size: 0.875rem;
-  line-height: 1.75;
-  letter-spacing: 0.04em;
+/* 代表者と同じ写真枠に、縦横比を保って写真全体を表示する。 */
+.home-profile-section .staff-profile-card .profile-photo {
+  height: auto;
+  min-height: 0;
+  object-fit: contain;
+  object-position: center;
 }
 
-.staff-profile-details {
-  margin: 16px 0 0;
-  font-size: 1rem;
-  line-height: 1.75;
-  letter-spacing: 0.04em;
-}
-
-.staff-profile-details > div {
-  display: grid;
-  grid-template-columns: 5em minmax(0, 1fr);
-  gap: 12px;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.staff-profile-details dt {
+.home-profile-section .staff-profile-name {
+  margin: 12px 0 0;
   color: var(--text);
-  font-weight: 400;
-}
-
-.staff-profile-details dd {
-  margin: 0;
-  overflow-wrap: anywhere;
+  font-size: 1.125rem;
+  line-height: 1.5;
 }
