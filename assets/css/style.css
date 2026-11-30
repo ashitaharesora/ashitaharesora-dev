@@ -3094,6 +3094,11 @@ main {
   }
 }
 
+/* ご相談の流れと白背景が続く代表紹介は、上余白の重複を避ける。 */
+.home-page .section.home-profile-section {
+  padding-top: 0;
+}
+
 /* ===== トップページ：季節のお知らせ ===== */
 .home-page .seasonal-notice {
   padding: 28px 0;
