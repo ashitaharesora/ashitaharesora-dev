@@ -3102,7 +3102,7 @@ main {
 /* ===== トップページ：季節のお知らせ ===== */
 .home-page .seasonal-notice {
   padding: 28px 0;
-  background: var(--accent);
+  background: #faf7ee;
   color: var(--text);
 }
 
@@ -3118,9 +3118,23 @@ main {
 }
 
 .home-page .seasonal-notice-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
   margin: 0 0 6px;
   font-size: 0.875rem;
   line-height: 1.5;
+}
+
+.home-page .seasonal-notice-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: none;
+  stroke: #a38340;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .home-page .seasonal-notice h2 {
@@ -3166,4 +3180,60 @@ main {
   .home-page .seasonal-notice-button {
     width: 100%;
   }
+}
+
+/* ===== 共通ヘッダー：事務所名の区切り線 ===== */
+.site-header .brand-name-labor {
+  position: relative;
+  padding-left: 0.4em;
+}
+
+.site-header .brand-name-labor::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  bottom: 0.15em;
+  border-left: 1px solid rgba(0, 81, 131, .4);
+}
+
+/* ===== トップページ：所属社会保険労務士 ===== */
+.home-profile-section .staff-profile-card {
+  margin-top: 28px;
+}
+
+.home-profile-section .staff-photo-placeholder {
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  letter-spacing: 0.04em;
+}
+
+.staff-profile-details {
+  margin: 16px 0 0;
+  font-size: 1rem;
+  line-height: 1.75;
+  letter-spacing: 0.04em;
+}
+
+.staff-profile-details > div {
+  display: grid;
+  grid-template-columns: 5em minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.staff-profile-details dt {
+  color: var(--text);
+  font-weight: 400;
+}
+
+.staff-profile-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
 }
