@@ -3102,7 +3102,7 @@ main {
 /* ===== トップページ：季節のお知らせ ===== */
 .home-page .seasonal-notice {
   padding: 28px 0;
-  background: #faf7ee;
+  background: #f3eddd;
   color: var(--text);
 }
 
@@ -3144,6 +3144,18 @@ main {
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: 0.06em;
+}
+
+.home-page .seasonal-notice-highlight {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  letter-spacing: 0.04em;
+}
+
+.home-page .seasonal-notice-highlight strong {
+  font-weight: 700;
 }
 
 .home-page .seasonal-notice-description {
