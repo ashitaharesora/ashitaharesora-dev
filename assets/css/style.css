@@ -3213,23 +3213,3 @@ main {
   bottom: 0.15em;
   border-left: 1px solid rgba(0, 81, 131, .4);
 }
-
-/* ===== トップページ：所属社会保険労務士 ===== */
-.home-profile-section .staff-profile-card {
-  margin-top: 28px;
-}
-
-/* 代表者と同じ写真枠に、縦横比を保って写真全体を表示する。 */
-.home-profile-section .staff-profile-card .profile-photo {
-  height: auto;
-  min-height: 0;
-  object-fit: contain;
-  object-position: center;
-}
-
-.home-profile-section .staff-profile-name {
-  margin: 12px 0 0;
-  color: var(--text);
-  font-size: 1.125rem;
-  line-height: 1.5;
-}
